@@ -1,6 +1,6 @@
 import { cx } from "@/utils/cx";
 import { useFieldContext } from "@/views/draw-calc/form-context";
-import type { FieldApi } from "@tanstack/react-form";
+import type { AnyFieldApi } from "@tanstack/react-form";
 import type React from "react";
 import { type ReactNode, useId } from "react";
 
@@ -238,45 +238,7 @@ export const RadioGroup: React.FC<RadioGroupProps> = ({
 };
 
 const getFieldProps = (
-	field: FieldApi<
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any, // biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any, // biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any,
-		// biome-ignore lint/suspicious/noExplicitAny: <explanation>
-		any
-	>,
+	field: AnyFieldApi,
 ): React.InputHTMLAttributes<HTMLInputElement> => {
 	return {
 		name: field.name,

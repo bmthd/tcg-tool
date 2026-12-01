@@ -78,8 +78,9 @@ export const calc = ({
 				for (let i = 0; i < targetCards.length; i++) {
 					product_C_Ki_ki_current_iteration *= combinations(
 						// biome-ignore lint/style/noNonNullAssertion: <explanation>
-						targetCards[i].K_in_deck!,
-						current_k_values_array[i],
+						targetCards[i]!.K_in_deck!,
+						// biome-ignore lint/style/noNonNullAssertion: <explanation>
+						current_k_values_array[i]!,
 					);
 				}
 
@@ -95,17 +96,19 @@ export const calc = ({
 				return;
 			}
 
-			const currentGroup = targetCards[groupIndex];
+			// biome-ignore lint/style/noNonNullAssertion: <explanation>
+			const currentGroup = targetCards[groupIndex]!;
 			// biome-ignore lint/style/noNonNullAssertion: <explanation>
 			const min_k_for_current_group = currentGroup.k_desired!;
 			let sum_k_drawn_by_previous_groups = 0;
 			for (let i = 0; i < groupIndex; i++)
-				sum_k_drawn_by_previous_groups += current_k_values_array[i];
+				// biome-ignore lint/style/noNonNullAssertion: <explanation>
+				sum_k_drawn_by_previous_groups += current_k_values_array[i]!;
 			let sum_min_k_for_remaining_groups_after_current = 0;
 			for (let i = groupIndex + 1; i < targetCards.length; i++)
 				sum_min_k_for_remaining_groups_after_current +=
 					// biome-ignore lint/style/noNonNullAssertion: <explanation>
-					targetCards[i].k_desired!;
+					targetCards[i]!.k_desired!;
 
 			const max_k_for_current_group = Math.min(
 				// biome-ignore lint/style/noNonNullAssertion: <explanation>
