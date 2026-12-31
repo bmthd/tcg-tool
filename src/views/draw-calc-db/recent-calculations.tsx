@@ -1,8 +1,8 @@
+import { useLiveQuery } from "@tanstack/react-db";
+import { ClockIcon, TrendingUpIcon } from "lucide-react";
 import { Section } from "@/ui/layout";
 import { Heading, Text } from "@/ui/typography";
 import { gameTemplates } from "@/views/draw-calc/const";
-import { useLiveQuery } from "@tanstack/react-db";
-import { ClockIcon, TrendingUpIcon } from "lucide-react";
 import { recentDrawCalcCollection } from "./collection";
 
 export const RecentCalculations = () => {

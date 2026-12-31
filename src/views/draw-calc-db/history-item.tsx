@@ -1,9 +1,9 @@
+import { eq, useLiveQuery } from "@tanstack/react-db";
+import { CalculatorIcon, TrashIcon } from "lucide-react";
 import { Button } from "@/ui/form";
 import { Section } from "@/ui/layout";
 import { Text } from "@/ui/typography";
 import { gameTemplates } from "@/views/draw-calc/const";
-import { eq, useLiveQuery } from "@tanstack/react-db";
-import { CalculatorIcon, TrashIcon } from "lucide-react";
 import { drawCalcCollection } from "./collection";
 import { useDeleteDrawCalc } from "./hooks";
 
@@ -16,7 +16,7 @@ export const HistoryItem = ({ calculationId }: HistoryItemProps) => {
 	const {
 		data: [calculation],
 		isLoading,
-		isError,
+		isLoadingError,
 	} = useLiveQuery((q) =>
 		q
 			.from({ calculations: drawCalcCollection })
@@ -43,7 +43,7 @@ export const HistoryItem = ({ calculationId }: HistoryItemProps) => {
 		);
 	}
 
-	if (isError || !calculation) {
+	if (isLoadingError || !calculation) {
 		return (
 			<Section className="border border-red-600">
 				<Text className="text-red-300 text-center">

@@ -1,5 +1,5 @@
-import { gameTemplateKeys } from "@/views/draw-calc/const";
 import * as v from "valibot";
+import { gameTemplateKeys } from "@/views/draw-calc/const";
 
 // 対象カードの型定義
 export interface TargetCard {

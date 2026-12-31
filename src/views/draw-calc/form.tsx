@@ -1,7 +1,3 @@
-import { Button } from "@/ui/form";
-import { Section } from "@/ui/layout";
-import { Tooltip } from "@/ui/overlay";
-import { Heading, Text } from "@/ui/typography";
 import {
 	CalculatorIcon,
 	PlusCircleIcon,
@@ -10,6 +6,10 @@ import {
 	UserIcon,
 } from "lucide-react";
 import { useCallback, useState } from "react";
+import { Button } from "@/ui/form";
+import { Section } from "@/ui/layout";
+import { Tooltip } from "@/ui/overlay";
+import { Heading, Text } from "@/ui/typography";
 import { gameTemplates } from "./const";
 import { useAppForm, withForm } from "./form-hook";
 import * as logic from "./logic";

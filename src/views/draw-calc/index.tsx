@@ -1,5 +1,3 @@
-import { Section } from "@/ui/layout";
-import { Heading, Text } from "@/ui/typography";
 import {
 	CalculatorIcon,
 	ChevronDownIcon,
@@ -8,6 +6,8 @@ import {
 	PlusCircleIcon,
 } from "lucide-react";
 import { useReducer } from "react";
+import { Section } from "@/ui/layout";
+import { Heading, Text } from "@/ui/typography";
 import { DrawCalcForm } from "./form";
 
 export const DrawCalcPage = () => {
@@ -46,6 +46,7 @@ const UsageGuide: React.FC = () => {
 	const [isOpen, toggle] = useReducer((state) => !state, false);
 	return (
 		<Section className="bg-slate-700/50">
+			{/* biome-ignore lint/a11y/noStaticElementInteractions: Enter/Spaceのキーボード操作を実装済みのため */}
 			<div
 				className="flex justify-between items-center cursor-pointer py-2"
 				onClick={toggle}

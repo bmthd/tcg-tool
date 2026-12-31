@@ -3,9 +3,9 @@ import {
 	BookOpen,
 	Circle,
 	type LucideProps,
-	Pocket,
 	Settings2,
 	Shield,
+	Smartphone,
 	Sun,
 } from "lucide-react";
 import type { UnionToTuple } from "type-fest";
@@ -67,7 +67,7 @@ export const gameTemplates = {
 		maxCopiesInDeck: 4,
 		description:
 			"デッキ: 20枚。基本手札5枚。先行・後攻ともに自身の最初のターン開始時に1枚ドロー。同名カードは4枚まで（仮）。",
-		Icon: Pocket,
+		Icon: Smartphone,
 	},
 	mtg: {
 		name: "マジック：ザ・ギャザリング (構築)",

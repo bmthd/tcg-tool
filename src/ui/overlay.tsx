@@ -31,7 +31,8 @@ export const Tooltip: React.FC<TooltipProps> = ({ content }) => {
 
 	return (
 		<>
-			{/* biome-ignore lint/a11y/useKeyWithClickEvents: <explanation> */}
+			{/* biome-ignore lint/a11y/useKeyWithClickEvents: ホバー表示が主でクリックは補助のため */}
+			{/* biome-ignore lint/a11y/noStaticElementInteractions: ホバー表示が主でクリックは補助のため */}
 			<span
 				className="ml-2 inline-flex items-center text-blue-400 cursor-pointer"
 				onMouseEnter={showTooltip}
