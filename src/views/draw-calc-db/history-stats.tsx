@@ -1,8 +1,8 @@
+import { useLiveQuery } from "@tanstack/react-db";
+import { BarChartIcon, CalendarIcon, TrendingUpIcon } from "lucide-react";
 import { Section } from "@/ui/layout";
 import { Heading, Text } from "@/ui/typography";
 import { gameTemplates } from "@/views/draw-calc/const";
-import { useLiveQuery } from "@tanstack/react-db";
-import { BarChartIcon, CalendarIcon, TrendingUpIcon } from "lucide-react";
 import {
 	drawCalcGameCountCollection,
 	drawCalcLatestCollection,

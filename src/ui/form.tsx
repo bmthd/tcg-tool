@@ -1,8 +1,8 @@
-import { cx } from "@/utils/cx";
-import { useFieldContext } from "@/views/draw-calc/form-context";
 import type { AnyFieldApi } from "@tanstack/react-form";
 import type React from "react";
 import { type ReactNode, useId } from "react";
+import { cx } from "@/utils/cx";
+import { useFieldContext } from "@/views/draw-calc/form-context";
 
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 	variant?: "primary" | "secondary" | "danger" | "active";
@@ -204,6 +204,7 @@ export const RadioGroup: React.FC<RadioGroupProps> = ({
 			)}
 			<fieldset
 				className="flex gap-2 justify-center"
+				// biome-ignore lint/a11y/noNoninteractiveElementToInteractiveRole: ラジオグループとして既存のセマンティクスを維持するため
 				role="radiogroup"
 				aria-labelledby={id}
 			>

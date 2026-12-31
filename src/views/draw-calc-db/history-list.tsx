@@ -1,7 +1,7 @@
-import { Section } from "@/ui/layout";
-import { Heading, Text } from "@/ui/typography";
 import { useLiveQuery } from "@tanstack/react-db";
 import { ClockIcon } from "lucide-react";
+import { Section } from "@/ui/layout";
+import { Heading, Text } from "@/ui/typography";
 import { drawCalcHistoryCollection } from "./collection";
 import { HistoryItem } from "./history-item";
 
@@ -9,7 +9,7 @@ export const HistoryList = () => {
 	const {
 		data: calculations,
 		isLoading,
-		isError,
+		isLoadingError,
 	} = useLiveQuery((q) =>
 		q
 			.from({ calculations: drawCalcHistoryCollection })
@@ -33,7 +33,7 @@ export const HistoryList = () => {
 		);
 	}
 
-	if (isError) {
+	if (isLoadingError) {
 		return (
 			<Section>
 				<div className="text-center py-12">
